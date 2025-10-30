@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: 0b8470f14337f6e409c89e1571f9c471
+  productGUID: b414d352ab7310f4ab46808a0d3ed92e
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: SwiftMain
+  productName: Baseline
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -844,16 +844,16 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: SwiftMain
-  metroPackageVersion: 
+  metroPackageName: Baseline
+  metroPackageVersion: 1.0.0.0
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: SwiftMain
+  metroApplicationDescription: Baseline
   wsaImages: {}
-  metroTileShortName: 
+  metroTileShortName: Baseline
   metroTileShowName: 0
   metroMediumTileShowName: 0
   metroLargeTileShowName: 0
@@ -920,12 +920,12 @@ PlayerSettings:
   qnxGraphicConfPath: 
   apiCompatibilityLevel: 6
   captureStartupLogs: {}
-  activeInputHandler: 1
+  activeInputHandler: 2
   windowsGamepadBackendHint: 0
-  cloudProjectId: 5ed87d91-3b28-4879-859e-65365c855692
+  cloudProjectId: 3ac8daf7-97cc-4444-921a-87e72bf68bd8
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: SwiftMain
+  projectName: Baseline
   organizationId: devonstarke497
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
